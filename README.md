@@ -69,15 +69,9 @@ Before running the project, install:
 
 You also need a Firebase project.
 
-2. Clone the Repository
 
-Download the project from GitHub or clone it using:
 
-git clone YOUR_GITHUB_REPOSITORY_URL
-
-Open the project folder in VS Code.
-
-3. Setup the Frontend
+2. Setup the Frontend
 
 Open a terminal and run:
 
@@ -96,7 +90,7 @@ npx expo start --web
 
 The application will open in the browser.
 
-4. Setup the Backend
+3. Setup the Backend
 
 Open another terminal:
 
